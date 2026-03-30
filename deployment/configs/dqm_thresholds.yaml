@@ -1,0 +1,8 @@
+detector_settings:
+  station_name: "CMS_BARREL"
+  sampling_rate: 1000 # Hz
+
+anomaly_detection:
+  pt_threshold: 50.5  # GeV
+  p_value_alpha: 0.05 # Significance level
+  max_reconstruction_error: 0.12
